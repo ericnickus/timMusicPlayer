@@ -5,79 +5,153 @@ import './MusicPlayer.css';
 const getData = () => [
   {
     id: 1,
-    name: "Love Loss",
-    artist: "locjaw",
-    cover: "/artwork/locjaw_logo.png",
-    audio: "/music/Love_Loss.mp3",
+    name: "# 1",
+    artist: "Nickus",
+    cover: "/artwork/nickuslogo1.jpg",
+    audio: "/music/1.mp3",
     color: ["#F4A460", "#8B4513"],
     active: true
   },
   {
     id: 2,
-    name: "Compromise",
-    artist: "locjaw",
-    cover: "/artwork/locjaw_logo.png",
-    audio: "/music/Compromise.mp3",
+    name: " #2",
+    artist: "Nickus",
+    cover: "/artwork/nickuslogo1.jpg",
+    audio: "/music/2.mp3",
     color: ["#F4A460", "#8B4513"],
     active: true
   },
   {
     id: 3,
-    name: "Someone",
-    artist: "locjaw",
-    cover: "/artwork/locjaw_logo.png",
-    audio: "/music/Someone.mp3",
+    name: " #3",
+    artist: "Nickus",
+    cover: "/artwork/nickuslogo1.jpg",
+    audio: "/music/3.mp3",
     color: ["#20B2AA", "#008B8B"],
     active: false
   },
   {
     id: 4,
-    name: "Come From",
-    artist: "locjaw",
-    cover: "/artwork/locjaw_logo.png",
-    audio: "/music/Come_From.mp3",
+    name: " # 4",
+    artist: "Nickus",
+    cover: "/artwork/nickuslogo1.jpg",
+    audio: "/music/4.mp3",
     color: ["#F4A460", "#8B4513"],
     active: true
   },
   {
     id: 5,
-    name: "Real Life",
-    artist: "locjaw",
-    cover: "/artwork/locjaw_logo.png",
-    audiori: "/music/Real_Life.mp3",
+    name: "ericidea2a",
+    artist: "Nickus",
+    cover: "/artwork/nickuslogo1.jpg",
+    audio: "/music/ericidea2a.mp3",
     color: ["#20B2AA", "#008B8B"],
     active: false
   },
   
   {
     id: 6,
-    name: "Bitch Slap",
-    artist: "locjaw",
-    cover: "/artwork/locjaw_logo.png",
-    audio: "/music/Bitch_Slap.mp3",
+    name: "ericidea5",
+    artist: "Nickus",
+    cover: "/artwork/nickuslogo1.jpg",
+    audio: "/music/ericidea5.mp3",
     color: ["#20B2AA", "#008B8B"],
     active: false
   },
   {
     id: 7,
-    name: "God Complex",
-    artist: "locjaw",
-    cover: "/artwork/locjaw_logo.png",
-    audio: "/music/God_Complex.mp3",
+    name: "ericidea6",
+    artist: "Nickus",
+    cover: "/artwork/nickuslogo1.jpg",
+    audio: "/music/ericidea6.mp3",
     color: ["#20B2AA", "#008B8B"],
     active: false
   },
   {
     id: 8,
-    name: "Because",
-    artist: "locjaw",
-    cover: "/artwork/locjaw_logo.png",
-    audio: "/music/Because.mp3",
+    name: "cleanmean",
+    artist: "Nickus",
+    cover: "/artwork/nickuslogo1.jpg",
+    audio: "/music/cleanmean.mp3",
+    color: ["#20B2AA", "#008B8B"],
+    active: false
+  },
+  {
+    id: 9,
+    name: "ericidea4mix",
+    artist: "Nickus",
+    cover: "/artwork/nickuslogo1.jpg",
+    audio: "/music/ericidea4mix.mp3",
+    color: ["#20B2AA", "#008B8B"],
+    active: false
+  },
+  {
+    id: 10,
+    name: "ericidea6locjawish",
+    artist: "Nickus",
+    cover: "/artwork/nickuslogo1.jpg",
+    audio: "/music/ericidea6locjawish.mp3",
+    color: ["#20B2AA", "#008B8B"],
+    active: false
+  },
+
+  {
+    id: 11,
+    name: "ericidea7mix",
+    artist: "Nickus",
+    cover: "/artwork/nickuslogo1.jpg",
+    audio: "/music/ericidea7.mp3",
+    color: ["#20B2AA", "#008B8B"],
+    active: false
+  },
+  {
+    id: 12,
+    name: "rawrhythymdrive",
+    artist: "Nickus",
+    cover: "/artwork/nickuslogo1.jpg",
+    audio: "/music/rawrythymdrive.mp3",
+    color: ["#20B2AA", "#008B8B"],
+    active: false
+  },
+  {
+    id: 13,
+    name: "factoryofrage?",
+    artist: "Nickus",
+    cover: "/artwork/nickuslogo1.jpg",
+    audio: "/music/factoryofrage.mp3",
+    color: ["#20B2AA", "#008B8B"],
+    active: false
+  },
+  {
+    id: 14,
+    name: "metalfire",
+    artist: "Nickus",
+    cover: "/artwork/nickuslogo1.jpg",
+    audio: "/music/metalfire.mp3",
+    color: ["#20B2AA", "#008B8B"],
+    active: false
+  },
+  {
+    id: 15,
+    name: "unnamed",
+    artist: "Nickus",
+    cover: "/artwork/nickuslogo1.jpg",
+    audio: "/music/unnamed.mp3",
+    color: ["#20B2AA", "#008B8B"],
+    active: false 
+  },
+  {
+    id: 16,
+    name: "youcouldhavegottajob4",
+    artist: "Nickus",
+    cover: "/artwork/nickuslogo1.jpg",
+    audio: "/music/youcouldhavegottajob4.mp3",
     color: ["#20B2AA", "#008B8B"],
     active: false
   }
+  
 
-];
+,];
 
 const MusicPlayer = () => {
   // Use a regular variable, not useState
@@ -189,7 +263,9 @@ const MusicPlayer = () => {
   return (
     <div className="music-player">
       <nav className="nav-bar">
-        <h1>Music Player</h1>
+        <h1>Tims Music Player</h1>
+        <br/>
+        <h5>Musical ideas from Nickus for you to listen to </h5>
         <div className="nav-buttons">
           <button onClick={handlePlayAll} className="button play-all-button">
             {isPlayingAll ? 'Stop All' : 'Play All'}
